@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./peli.css">
+    <title>Mailapeli</title>
+</head>
+<body>
+    <h1>Mailapeli</h1>
+
+    <div class="wrapper">
+        <canvas id="canvaasi" width="600" height="400"></canvas>
+        <div id="scoreboard">
+            <h3 id="score">Score: </h3>
+        </div>
+    </div>
+
+    <dialog id="gameOverDialog">
+        <p>Peli loppui!</p>
+        <h3 id="finalScore"></h3>
+        <button onclick="restartGame()">Uudelleen</button>
+    </dialog>
+
+    <script src="./peli.js"></script>
+
+</body>
+</html>

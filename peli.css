@@ -1,0 +1,21 @@
+body {
+    background-color: deepskyblue;
+}
+
+.wrapper {
+    display: flex;
+}
+
+canvas {
+    border-top: 2px solid red;
+    border-left: 2px solid red;
+    border-right: 2px solid red;
+}
+
+#scoreboard {
+    border:1px solid rgb(202, 93, 93);
+    color:white; 
+    width: 200px; 
+    height: 200px;
+    order: 1; /*1 after the 0*/
+}
